@@ -13,6 +13,12 @@ I am an MSc student in Quantitative Finance at the University of Turin. My acade
 
 ## Research & Projects
 
+### Fixed Income & Interest-Rate Risk
+
+| Project | Research focus |
+| --- | --- |
+| [Fixed Income Portfolio Valuation and Static Hedging](https://github.com/Francesco-Florio/Francesco-Florio/tree/main/projects/Fixed-Income-Hedging) · **In progress** | Valuation of a two-bond portfolio and forward-starting interest-rate swaps using an LSEG curve export. Parallel-shift and slope sensitivities, one- and two-factor static hedges, and full revaluation under seven curve scenarios. University project, 2026–2027. |
+
 ### Machine Learning & Portfolio Optimisation
 
 | Project | Research focus |

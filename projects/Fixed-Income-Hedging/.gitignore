@@ -1,0 +1,18 @@
+# Local Python and Jupyter environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.jupyter/
+
+# Local market-data exports
+data/*.xlsx
+data/*.xls
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Course-supplied pricing library, kept local pending publication permission
+FI_library.py
